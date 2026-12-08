@@ -34,7 +34,7 @@ for angle, lengths in Muscle_lengths.items():
         else:
             FV = 1.8 - 0.8*((1 + V/Vmax)/(1 - 7.56*V/(k*Vmax)))
 
-        Fmuscle = Fmax[index]*(FA*FV*FQ+FP)# Fmuscle - Total muscle force N/mm
+        Fmuscle = Fmax[index]*(FA*FV*FQ+FP)# Fmuscle - Total muscle force N
         Torque = Fmuscle*Moment_arms[index] 
         
         print(Muscle_names[index])
